@@ -8,4 +8,4 @@ Osobní data v repozitáři nejsou. Zůstávají v zařízení a po připojení 
 - `app.js`, `style.css`: obrazovky
 - `sw.js`: offline režim
 
-Písma Doto, Geist a Space Mono jsou pod licencí SIL OFL 1.1.
+Písma Doto a Geist jsou pod licencí SIL OFL 1.1.
